@@ -28,26 +28,9 @@ Welcome to my **ITE 102 Portfolio**! This portfolio contains my Java programming
 ## Midterm Projects
 
 ### 1. Matrix
-* **Description:** A Java console application built using a 2D array that lets users populate a grid with integer values and automatically calculates the sum of every row and column.
-* **Technologies Used:**
-  * Java
-  * Scanner Class
-  * 2D Array
-  * Nested for loops
-* **What I Learned:**
-  * Actually figuring out how 2D arrays work and how to traverse rows and columns using nested loops without getting lost in the indices.
 * **Link:** [Lab Task #1](https://github.com/R20181018011/Portfolio/tree/main/Midterm%20Lab%20Tasks/Lab%20task%201)
 
 ### 2. Student Grade Management System
-* **Description:** A 3D array-based Java program designed to organize sections, students, and their enrolled subjects. After the user inputs grades for each subject, the system calculates the average grade for every individual student as well as the overall average for the entire section.
-* **Technologies Used:**
-  * Java
-  * Scanner Class
-  * 3D Array
-  * Nested for loop
-  * Math
-* **What I Learned:**
-  * Managing multi-dimensional data structures challenged me to think more creatively and write cleaner, more concise code.
 * **Link:** [Lab Task #2](https://github.com/R20181018011/Portfolio/tree/main/Midterm%20Lab%20Tasks/lab%20task%202)
 
 ---
