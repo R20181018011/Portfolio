@@ -33,6 +33,12 @@ Welcome to my **ITE 102 Portfolio**! This portfolio contains my Java programming
 ### 2. Student Grade Management System
 * **Link:** [Lab Task #2](https://github.com/R20181018011/Portfolio/tree/main/Midterm%20Lab%20Tasks/lab%20task%202)
 
+### 3. Student Grade Management System made with Methods
+* **Link:** [Lab Task #3](https://github.com/R20181018011/Portfolio/tree/main/Midterm%20Lab%20Tasks/lab%20task%203)
+
+### 4. Java Class Package with Methods and Recursion Task
+* **Link:** [Lab Task #4](https://github.com/R20181018011/Portfolio/tree/main/Midterm%20Lab%20Tasks/lab%20task%204)
+
 ---
 
 ## Finals Projects
